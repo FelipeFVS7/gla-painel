@@ -1,0 +1,17 @@
+name: Publicar versão
+on:
+  push:
+    branches: [pacote]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Criar a versão com o .exe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="v$(cat versao.txt)"
+          gh release create "$v" GLA-Painel.exe --target main --title "GLA Painel $v" --notes-file novidades.md --latest

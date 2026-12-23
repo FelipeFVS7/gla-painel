@@ -1,0 +1,5 @@
+- Feedback e ideias: mande sugestões e vote nas dos outros
+- Menu novo em Mais opções, com links oficiais do jogo
+- Temas: claro, escuro ou com as suas cores
+- Imagens nos talentos
+- Modo mini com mais abas e livre para arrastar
