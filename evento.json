@@ -1,0 +1,17 @@
+{
+  "revisao": 1,
+  "id": "natal-2026",
+  "nome": "Evento de Natal",
+  "texto": "Enfrente o Krampus: faça 2 SMs de Natal e ganhe prêmios.",
+  "meta": 2,
+  "inicio": "2026-12-18T00:00:00-03:00",
+  "fim": "2027-01-10T00:00:00-03:00",
+  "codigosTitulo": "Códigos de Natal",
+  "codigosNota": "Resgate com o Santa Urouge, no Black Market.",
+  "codigos": [
+    "RK8MFB4",
+    "ZX3JWP7",
+    "VN5KHT9",
+    "PL2QXD6"
+  ]
+}
